@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "MyTubeTool",
+  "version": "1.2.0",
+  "description": "__MSG_aciklama__",
+  "default_locale": "en",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAomy8bvOaWU1+6dJSac4G9nejtUPucTb/0P9pMK8DGtbf9GsuGGq45WuezC9xdTH1Med2W6V4we36k2BwXQ6sTRTO/YWtviobJfky426T3JDnBS71q4o0joLcllkXr3IDJauU802SZzmSYSc5Mkc+3bePRPtGrQZoXAwsZmXju4ZYWq4/VwSfLzu1LZ97MZgXXlusvQE3XkgGzxKgjbWbqTJ8U7dOJsDEIhmbXmNNz+o2oHkgRrxvUSv2qafMsEVZWa+dZ3NNc9ZTVtKWtyqSiFaPUoLyRJI5dAnIBYnxaLeGiXEKOnZQGWFlG1JR7TwuxEpblhjCtg6u2AS6Q5YrmwIDAQAB",
+  "minimum_chrome_version": "121",
+  "permissions": ["declarativeNetRequestWithHostAccess", "scripting", "storage", "nativeMessaging"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://m.youtube.com/*",
+    "https://music.youtube.com/*"
+  ],
+  "content_scripts": [
+    { "matches": ["https://www.youtube.com/*"], "js": ["indir.js"], "run_at": "document_idle" }
+  ],
+  "background": { "service_worker": "arkaplan.js" },
+  "action": { "default_title": "MyTubeTool", "default_popup": "pencere.html" },
+  "icons": { "16": "simge/16.png", "48": "simge/48.png", "128": "simge/128.png" },
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "ag", "enabled": true, "path": "ag-kurallari.json" }]
+  }
+}

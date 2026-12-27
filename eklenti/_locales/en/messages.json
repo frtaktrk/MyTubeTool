@@ -1,0 +1,152 @@
+{
+  "aciklama": {
+    "message": "Blocks YouTube ads and downloads videos as MP4/MP3. Runs only on YouTube and collects no data."
+  },
+  "dil": {
+    "message": "en"
+  },
+  "reklamEngelle": {
+    "message": "Block ads"
+  },
+  "yalnizYoutube": {
+    "message": "Works only on YouTube."
+  },
+  "acildi": {
+    "message": "Turned on."
+  },
+  "kapatildi": {
+    "message": "Turned off."
+  },
+  "ayarHatasi": {
+    "message": "Could not change the setting: $1"
+  },
+  "yanitYok": {
+    "message": "no response"
+  },
+  "kapaliRozeti": {
+    "message": "OFF"
+  },
+  "hakkinda": {
+    "message": "About"
+  },
+  "gelistirici": {
+    "message": "Developer:"
+  },
+  "lisans": {
+    "message": "License:"
+  },
+  "kosullarBaglantisi": {
+    "message": "Legal notice and terms of use"
+  },
+  "hakkindaMetni": {
+    "message": "Blocks YouTube ads and downloads videos as MP4 or MP3. Collects no data. Not affiliated with YouTube or Google."
+  },
+  "indir": {
+    "message": "Download"
+  },
+  "bicimKalite": {
+    "message": "Format and quality"
+  },
+  "indirmeyiBaslat": {
+    "message": "Start download"
+  },
+  "indirmeIlerlemesi": {
+    "message": "Download progress"
+  },
+  "iptal": {
+    "message": "Cancel"
+  },
+  "iptalEdildi": {
+    "message": "Download canceled."
+  },
+  "kisaUyari": {
+    "message": "Only download videos whose copyright you own. Unauthorized copying and use is a criminal offense."
+  },
+  "onayBaslik": {
+    "message": "Legal notice and disclaimer"
+  },
+  "onayMetni": {
+    "message": "This feature is only for downloading, for testing purposes, videos whose copyright you own. Copying, distributing or using someone else's work without permission is a criminal offense. All responsibility for misuse or unlawful use lies with the user; the developer accepts no liability."
+  },
+  "onayTamMetin": {
+    "message": "Full text: extension button › Legal notice and terms of use."
+  },
+  "onayBeyan": {
+    "message": "I have read and accept this. I declare that I will only download videos I hold the rights to."
+  },
+  "kabulEt": {
+    "message": "Accept and continue"
+  },
+  "eklentiYenilendi": {
+    "message": "The extension was reloaded. Refresh this page too."
+  },
+  "baglantiKoptu": {
+    "message": "Lost connection to the helper. Try again."
+  },
+  "kalitelerAliniyor": {
+    "message": "Getting available qualities…"
+  },
+  "grupVideo": {
+    "message": "MP4 (video)"
+  },
+  "grupSes": {
+    "message": "MP3 (audio only)"
+  },
+  "bicimYok": {
+    "message": "No downloadable format was found for this video."
+  },
+  "kaydedildi": {
+    "message": "Saved to your Downloads folder: $1"
+  },
+  "yuzde": {
+    "message": "$1%"
+  },
+  "asama_hazirlik": {
+    "message": "Preparing…"
+  },
+  "asama_video": {
+    "message": "Downloading video"
+  },
+  "asama_ses": {
+    "message": "Downloading audio"
+  },
+  "asama_birlestirme": {
+    "message": "Merging…"
+  },
+  "asama_mp3": {
+    "message": "Converting to MP3…"
+  },
+  "hata_yardimciYok": {
+    "message": "The download helper is not registered with Chrome. Run the MyTubeTool setup again."
+  },
+  "hata_baslatilamadi": {
+    "message": "The download helper could not start: $1"
+  },
+  "hata_dogrulama": {
+    "message": "YouTube is temporarily asking for verification. Try again later."
+  },
+  "hata_oturum": {
+    "message": "YouTube requires sign-in for this video. The helper does not use your account, so it cannot download it."
+  },
+  "hata_reddetti": {
+    "message": "YouTube refused the download. Run MyTubeTool › Update download tool from the Start menu."
+  },
+  "hata_baglanti": {
+    "message": "Could not connect to YouTube."
+  },
+  "hata_canli": {
+    "message": "Live streams cannot be downloaded."
+  },
+  "hata_kaliteYok": {
+    "message": "This quality is no longer available. Choose another one."
+  },
+  "hata_dosyaYok": {
+    "message": "The file could not be created."
+  },
+  "hata_gecersiz": {
+    "message": "Invalid request."
+  },
+  "hata_genel": {
+    "message": "Download failed: $1"
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 230px; margin: 16px; font: 14px system-ui, sans-serif; }
+  h1 { font-size: 15px; margin: 0 0 12px; }
+  label { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+  input { width: 18px; height: 18px; }
+  section { margin-top: 14px; border-top: 1px solid rgba(128,128,128,.4); }
+  h2 { font-size: 13px; margin: 12px 0 0; }
+  section p { margin-top: 6px; }
+  p { margin: 12px 0 0; font-size: 12px; opacity: .75; }
+</style>
+<h1>MyTubeTool</h1>
+<label><input type="checkbox" id="anahtar" disabled> <span data-metin="reklamEngelle"></span></label>
+<p id="durum" role="status" data-metin="yalnizYoutube"></p>
+<section aria-labelledby="hakkinda">
+  <h2 id="hakkinda" data-metin="hakkinda"></h2>
+  <p>MyTubeTool <span id="surum"></span></p>
+  <p><span data-metin="gelistirici"></span> <strong>Fırat AKTÜRK</strong></p>
+  <p><span data-metin="lisans"></span> GPL-3.0 · <a id="kosullar" target="_blank" data-metin="kosullarBaglantisi"></a></p>
+  <p data-metin="hakkindaMetni"></p>
+</section>
+<script src="pencere.js"></script>
+</html>

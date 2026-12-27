@@ -1,0 +1,152 @@
+{
+  "aciklama": {
+    "message": "YouTube reklamlarını engeller, videoyu MP4/MP3 olarak indirir. Yalnızca YouTube'da çalışır, veri toplamaz."
+  },
+  "dil": {
+    "message": "tr"
+  },
+  "reklamEngelle": {
+    "message": "Reklamları engelle"
+  },
+  "yalnizYoutube": {
+    "message": "Yalnızca YouTube'da çalışır."
+  },
+  "acildi": {
+    "message": "Açıldı."
+  },
+  "kapatildi": {
+    "message": "Kapatıldı."
+  },
+  "ayarHatasi": {
+    "message": "Ayar değiştirilemedi: $1"
+  },
+  "yanitYok": {
+    "message": "yanıt yok"
+  },
+  "kapaliRozeti": {
+    "message": "KPL"
+  },
+  "hakkinda": {
+    "message": "Hakkında"
+  },
+  "gelistirici": {
+    "message": "Geliştirici:"
+  },
+  "lisans": {
+    "message": "Lisans:"
+  },
+  "kosullarBaglantisi": {
+    "message": "Yasal uyarı ve kullanım koşulları"
+  },
+  "hakkindaMetni": {
+    "message": "YouTube reklamlarını engeller, videoyu MP4 veya MP3 olarak indirir. Veri toplamaz. YouTube veya Google ile bağlantısı yoktur."
+  },
+  "indir": {
+    "message": "İndir"
+  },
+  "bicimKalite": {
+    "message": "Biçim ve kalite"
+  },
+  "indirmeyiBaslat": {
+    "message": "İndirmeyi başlat"
+  },
+  "indirmeIlerlemesi": {
+    "message": "İndirme ilerlemesi"
+  },
+  "iptal": {
+    "message": "İptal"
+  },
+  "iptalEdildi": {
+    "message": "İndirme iptal edildi."
+  },
+  "kisaUyari": {
+    "message": "Yalnızca telif hakkı sana ait videoları indir. İzinsiz çoğaltma ve kullanım suçtur."
+  },
+  "onayBaslik": {
+    "message": "Yasal uyarı ve sorumluluk reddi"
+  },
+  "onayMetni": {
+    "message": "Bu özellik yalnızca telif hakkı sana ait olan videoları test amacıyla indirmen içindir. Başkasına ait bir eseri izinsiz çoğaltmak, dağıtmak veya kullanmak suçtur. Amaç dışı veya hukuka aykırı kullanımın bütün sorumluluğu kullanana aittir; geliştirici sorumluluk kabul etmez."
+  },
+  "onayTamMetin": {
+    "message": "Metnin tamamı: eklenti düğmesi › Yasal uyarı ve kullanım koşulları."
+  },
+  "onayBeyan": {
+    "message": "Okudum, kabul ediyorum. Yalnızca haklarına sahip olduğum videoları indireceğimi beyan ederim."
+  },
+  "kabulEt": {
+    "message": "Kabul et ve devam et"
+  },
+  "eklentiYenilendi": {
+    "message": "Eklenti yenilenmiş. Bu sayfayı da yenile."
+  },
+  "baglantiKoptu": {
+    "message": "Yardımcıyla bağlantı koptu. Yeniden dene."
+  },
+  "kalitelerAliniyor": {
+    "message": "Kaliteler alınıyor…"
+  },
+  "grupVideo": {
+    "message": "MP4 (video)"
+  },
+  "grupSes": {
+    "message": "MP3 (yalnızca ses)"
+  },
+  "bicimYok": {
+    "message": "Bu video için indirilebilir biçim bulunamadı."
+  },
+  "kaydedildi": {
+    "message": "İndirilenler klasörüne kaydedildi: $1"
+  },
+  "yuzde": {
+    "message": "%$1"
+  },
+  "asama_hazirlik": {
+    "message": "Hazırlanıyor…"
+  },
+  "asama_video": {
+    "message": "Video iniyor"
+  },
+  "asama_ses": {
+    "message": "Ses iniyor"
+  },
+  "asama_birlestirme": {
+    "message": "Birleştiriliyor…"
+  },
+  "asama_mp3": {
+    "message": "MP3’e çevriliyor…"
+  },
+  "hata_yardimciYok": {
+    "message": "İndirme yardımcısı Chrome’a tanıtılmamış. MyTubeTool kurulumunu yeniden çalıştır."
+  },
+  "hata_baslatilamadi": {
+    "message": "İndirme yardımcısı başlatılamadı: $1"
+  },
+  "hata_dogrulama": {
+    "message": "YouTube geçici olarak doğrulama istiyor. Daha sonra yeniden dene."
+  },
+  "hata_oturum": {
+    "message": "YouTube bu video için oturum istiyor; yardımcı hesabını kullanmadığından indiremez."
+  },
+  "hata_reddetti": {
+    "message": "YouTube indirmeyi reddetti. Başlat menüsünden MyTubeTool › İndirme aracını güncelle’yi çalıştır."
+  },
+  "hata_baglanti": {
+    "message": "YouTube’a bağlanılamadı."
+  },
+  "hata_canli": {
+    "message": "Canlı yayınlar indirilemez."
+  },
+  "hata_kaliteYok": {
+    "message": "Bu kalite artık sunulmuyor. Başka bir kalite seç."
+  },
+  "hata_dosyaYok": {
+    "message": "Dosya oluşturulamadı."
+  },
+  "hata_gecersiz": {
+    "message": "Geçersiz istek."
+  },
+  "hata_genel": {
+    "message": "İndirilemedi: $1"
+  }
+}

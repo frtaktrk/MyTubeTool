@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>MyTubeTool – Kurulum rehberi</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  img { display: block; width: 100%; height: auto; margin: 12px 0; border: 1px solid rgba(128,128,128,.4); border-radius: 8px; }
+  .kopya { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  code { padding: 6px 10px; border-radius: 6px; background: rgba(128,128,128,.18); overflow-wrap: anywhere; }
+  button { font: inherit; padding: 5px 14px; border-radius: 6px; border: 1px solid rgba(128,128,128,.6); background: transparent; cursor: pointer; }
+  .uyari { margin-top: 36px; padding: 4px 18px; border: 1px solid #c77700; border-radius: 8px; }
+</style>
+</head>
+<body>
+<p><a href="guide.html" lang="en">English</a></p>
+<h1>Son adım: eklentiyi Chrome’a ekle</h1>
+<p>Dosyalar kuruldu. Chrome, mağaza dışındaki eklentileri kendiliğinden eklemediği için bu adımı bir kez elle yapman gerekiyor.</p>
+
+<h2>1. Uzantılar sayfasını aç</h2>
+<p>Bu adresi kopyala, Chrome’un adres çubuğuna yapıştır ve Enter’a bas:</p>
+<div class="kopya"><code>chrome://extensions</code><button type="button">Kopyala</button></div>
+
+<h2>2. Geliştirici modunu aç</h2>
+<p>Sağ üstteki anahtara bas.</p>
+<img src="tr/1-gelistirici-modu.png" alt="Uzantılar sayfasının sağ üstündeki Geliştirici modu anahtarı">
+
+<h2>3. Eklenti klasörünü seç</h2>
+<p><strong>Paketlenmemiş öğe yükle</strong> düğmesine bas.</p>
+<img src="tr/2-ogeyi-yukle.png" alt="Sol üstteki Paketlenmemiş öğe yükle düğmesi">
+<p>Açılan pencerede <strong>Klasör</strong> kutusuna bu yolu yapıştır ve <strong>Klasör Seç</strong>’e bas:</p>
+<div class="kopya"><code id="yol">eklenti</code><button type="button">Kopyala</button></div>
+<p>MyTubeTool listede görünüyorsa kurulum tamamdır. Bu klasörü silme veya taşıma; Chrome eklentiyi oradan okur.</p>
+<img src="tr/3-eklendi.png" alt="Listeye eklenmiş MyTubeTool kartı">
+
+<h2>4. Kullan</h2>
+<p>Açık YouTube sekmelerini yenile. Reklamlar kendiliğinden engellenir. Videonun altında <strong>İndir</strong> düğmesi görünür; ilk basışta yasal uyarıyı onaylaman istenir.</p>
+<img src="tr/4-indir.png" alt="Videonun altındaki İndir düğmesi ve kalite seçimi">
+
+<div class="uyari">
+<h2>Yasal uyarı</h2>
+<p>İndirme özelliği yalnızca telif hakkı sana ait olan videoları test amacıyla indirmen içindir. Başkasına ait bir eseri izinsiz çoğaltmak, dağıtmak veya kullanmak suçtur. Amaç dışı veya hukuka aykırı kullanımın sorumluluğu kullanana aittir. <a href="../../eklenti/kosullar.tr.txt">Metnin tamamını oku</a></p>
+</div>
+
+<h2>Sorun çıkarsa</h2>
+<ul>
+  <li><strong>“Yardımcı tanıtılmamış”:</strong> Kurulumu yeniden çalıştır, sonra Chrome’u kapatıp aç.</li>
+  <li><strong>“YouTube indirmeyi reddetti”:</strong> Başlat menüsünden MyTubeTool › İndirme aracını güncelle’yi çalıştır.</li>
+  <li><strong>Video açılmıyor:</strong> Eklenti düğmesinden reklam engellemeyi kapatıp yeniden dene.</li>
+  <li><strong>Kaldırmak için:</strong> Önce uzantılar sayfasında eklentiyi kaldır, sonra Windows’un Uygulamalar listesinden MyTubeTool’u kaldır.</li>
+</ul>
+<p>Geliştirici: Fırat AKTÜRK</p>
+<script>
+  // Klasör yolu, rehberin bulunduğu yerden hesaplanır.
+  if (location.protocol === 'file:') {
+    document.getElementById('yol').textContent =
+      decodeURIComponent(new URL('../../eklenti', location.href).pathname).slice(1).replaceAll('/', '\\');
+  }
+  for (const dugme of document.querySelectorAll('.kopya button')) {
+    dugme.addEventListener('click', async () => {
+      const kod = dugme.previousElementSibling;
+      try {
+        await navigator.clipboard.writeText(kod.textContent);
+        dugme.textContent = 'Kopyalandı';
+      } catch {
+        getSelection().selectAllChildren(kod);
+        dugme.textContent = 'Seçildi: Ctrl+C’ye bas';
+      }
+    });
+  }
+</script>
+</body>
+</html>

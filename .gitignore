@@ -1,0 +1,6 @@
+# Kurulumda indirilen büyük araçlar
+yardimci/araclar/
+# Üretilen kurulum dosyası
+kurulum/cikti/
+# Chrome tarafından oluşturulur
+eklenti/_metadata/

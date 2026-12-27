@@ -1,0 +1,16 @@
+/* Sayfadaki reklam kutuları (seçiciler EasyList ve Anti-circumvention listelerinden uyarlandı). */
+ytd-ad-slot-renderer,
+ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer),
+ytd-search-pyv-renderer,
+ytd-merch-shelf-renderer,
+#masthead-ad,
+#player-ads.ytd-watch-flexy,
+ytd-engagement-panel-section-list-renderer[target-id^="engagement-panel-ads"],
+#shopping-timely-shelf,
+.ytp-timely-shelf-overlay,
+yt-overlay-product-sticker,
+ad-slot-renderer,
+ytm-rich-item-renderer:has(> ad-slot-renderer),
+ytm-companion-slot:has(> ytm-companion-ad-renderer) {
+  display: none !important;
+}

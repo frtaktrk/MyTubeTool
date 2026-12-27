@@ -1,0 +1,7 @@
+{
+  "name": "mytubetool.yardimci",
+  "description": "MyTubeTool indirme yardımcısı",
+  "path": "yardimci.bat",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://hlecfokcnclnniefengomamekhdojdnp/"]
+}

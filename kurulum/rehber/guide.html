@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>MyTubeTool – Setup guide</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; font: 16px/1.6 system-ui, sans-serif; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  img { display: block; width: 100%; height: auto; margin: 12px 0; border: 1px solid rgba(128,128,128,.4); border-radius: 8px; }
+  .kopya { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  code { padding: 6px 10px; border-radius: 6px; background: rgba(128,128,128,.18); overflow-wrap: anywhere; }
+  button { font: inherit; padding: 5px 14px; border-radius: 6px; border: 1px solid rgba(128,128,128,.6); background: transparent; cursor: pointer; }
+  .uyari { margin-top: 36px; padding: 4px 18px; border: 1px solid #c77700; border-radius: 8px; }
+</style>
+</head>
+<body>
+<p><a href="rehber.html" lang="tr">Türkçe</a></p>
+<h1>Last step: add the extension to Chrome</h1>
+<p>The files are installed. Chrome does not add extensions from outside its store automatically, so you need to do this step by hand once.</p>
+
+<h2>1. Open the extensions page</h2>
+<p>Copy this address, paste it into Chrome’s address bar and press Enter:</p>
+<div class="kopya"><code>chrome://extensions</code><button type="button">Copy</button></div>
+
+<h2>2. Turn on Developer mode</h2>
+<p>Click the switch in the top right corner.</p>
+<img src="en/1-gelistirici-modu.png" alt="The Developer mode switch at the top right of the extensions page">
+
+<h2>3. Select the extension folder</h2>
+<p>Click <strong>Load unpacked</strong>.</p>
+<img src="en/2-ogeyi-yukle.png" alt="The Load unpacked button at the top left">
+<p>In the window that opens, paste this path into the <strong>Folder</strong> box and click <strong>Select Folder</strong>:</p>
+<div class="kopya"><code id="yol">eklenti</code><button type="button">Copy</button></div>
+<p>When MyTubeTool appears in the list, setup is complete. Do not delete or move this folder; Chrome reads the extension from there.</p>
+<img src="en/3-eklendi.png" alt="The MyTubeTool card added to the list">
+
+<h2>4. Use it</h2>
+<p>Refresh any open YouTube tabs. Ads are blocked automatically. A <strong>Download</strong> button appears below the video; the first time you click it, you are asked to accept the legal notice.</p>
+<img src="en/4-indir.png" alt="The Download button and quality selection below the video">
+
+<div class="uyari">
+<h2>Legal notice</h2>
+<p>The download feature is only for downloading, for testing purposes, videos whose copyright you own. Copying, distributing or using someone else’s work without permission is a criminal offense. Responsibility for misuse or unlawful use lies with the user. <a href="../../eklenti/kosullar.en.txt">Read the full text</a></p>
+</div>
+
+<h2>If something goes wrong</h2>
+<ul>
+  <li><strong>“The download helper is not registered”:</strong> Run setup again, then close and reopen Chrome.</li>
+  <li><strong>“YouTube refused the download”:</strong> Run MyTubeTool › Update download tool from the Start menu.</li>
+  <li><strong>A video does not play:</strong> Turn off ad blocking with the extension button and try again.</li>
+  <li><strong>To uninstall:</strong> First remove the extension on the extensions page, then uninstall MyTubeTool from the Windows Apps list.</li>
+</ul>
+<p>Developer: Fırat AKTÜRK</p>
+<script>
+  // Klasör yolu, rehberin bulunduğu yerden hesaplanır.
+  if (location.protocol === 'file:') {
+    document.getElementById('yol').textContent =
+      decodeURIComponent(new URL('../../eklenti', location.href).pathname).slice(1).replaceAll('/', '\\');
+  }
+  for (const dugme of document.querySelectorAll('.kopya button')) {
+    dugme.addEventListener('click', async () => {
+      const kod = dugme.previousElementSibling;
+      try {
+        await navigator.clipboard.writeText(kod.textContent);
+        dugme.textContent = 'Copied';
+      } catch {
+        getSelection().selectAllChildren(kod);
+        dugme.textContent = 'Selected: press Ctrl+C';
+      }
+    });
+  }
+</script>
+</body>
+</html>

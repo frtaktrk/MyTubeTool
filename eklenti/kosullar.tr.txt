@@ -1,0 +1,27 @@
+﻿MYTUBETOOL
+YASAL UYARI, KULLANIM KOŞULLARI VE SORUMLULUK REDDİ
+Geliştirici: Fırat AKTÜRK · Son güncelleme: 27 Aralık 2026
+
+1. İNDİRME ÖZELLİĞİNİN AMACI
+Video ve ses indirme özelliği, yalnızca telif hakkı kullanıcının kendisine ait olan videoları test amacıyla indirmesi için sunulmuştur. Başkalarına ait içerikleri indirmek için tasarlanmamıştır ve bu amaçla kullanılmamalıdır.
+
+2. TELİF HAKLARI
+Başkasına ait bir eseri hak sahibinin izni olmadan çoğaltmak, dağıtmak, yayımlamak, işlemek veya ticari amaçla kullanmak suçtur. Bu eylemler, 5846 sayılı Fikir ve Sanat Eserleri Kanunu başta olmak üzere ilgili mevzuat uyarınca hukuki ve cezai sorumluluk doğurur. Diğer ülkelerde yaşayan kullanıcılar kendi ülkelerinin yasalarına uymakla yükümlüdür.
+
+3. ÜÇÜNCÜ TARAFLARIN KOŞULLARI
+YouTube Hizmet Şartları içerik indirmeyi ve reklamların engellenmesini kısıtlayabilir. Bu şartları okumak ve onlara uymak kullanıcının sorumluluğundadır. Aykırı kullanım, hesabın kısıtlanması gibi sonuçlar doğurabilir.
+
+4. KULLANICININ SORUMLULUĞU
+Kullanıcı, indirdiği içeriğin haklarına sahip olduğunu kabul ve beyan eder. Yazılımın amacı dışında veya hukuka aykırı kullanılmasından doğan her türlü hukuki, cezai ve mali sorumluluk, yazılımı bu şekilde kullanan kişiye aittir.
+
+5. SORUMLULUK REDDİ
+Yazılım ücretsiz ve "olduğu gibi" sunulur. Kesintisiz veya hatasız çalışacağına ya da belirli bir amaca uygun olduğuna ilişkin hiçbir garanti verilmez. Geliştirici, yürürlükteki hukukun izin verdiği ölçüde, yazılımın kullanılmasından, kullanılamamasından, kötüye veya hukuka aykırı kullanılmasından doğan zararlardan sorumlu değildir.
+
+6. BAĞIMSIZLIK
+Bu yazılımın YouTube veya Google ile bağlantısı yoktur; bu şirketlerce onaylanmamış veya desteklenmemiştir. YouTube, Google LLC'nin ticari markasıdır.
+
+7. GİZLİLİK VE ÜÇÜNCÜ TARAF YAZILIMLAR
+Yazılım kişisel veri toplamaz. İndirme için yt-dlp, ffmpeg ve Node.js kullanılır; bunlar kendi lisanslarına tabidir ve kurulum sırasında yayımcılarının adreslerinden indirilir.
+
+8. YAZILIM LİSANSI
+Yazılımın kaynak kodu GNU Genel Kamu Lisansı sürüm 3 (GPL-3.0) ile lisanslanmıştır. Bu metin, yasal bir uyarı ve sorumluluk reddidir; GPL-3.0'ın tanıdığı haklara ek bir kısıtlama getirmez.

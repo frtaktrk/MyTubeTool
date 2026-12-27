@@ -1,0 +1,29 @@
+﻿MYTUBETOOL
+LEGAL NOTICE, TERMS OF USE AND DISCLAIMER
+Developer: Fırat AKTÜRK · Last updated: 27 December 2026
+
+1. PURPOSE OF THE DOWNLOAD FEATURE
+The video and audio download feature is provided solely so that users can download, for testing purposes, videos whose copyright they own themselves. It is not designed for downloading content that belongs to others and must not be used for that purpose.
+
+2. COPYRIGHT
+Copying, distributing, publishing, adapting or commercially using someone else's work without the permission of the rights holder is a criminal offense. Such acts give rise to civil and criminal liability under applicable law, in particular Turkish Law No. 5846 on Intellectual and Artistic Works. Users living in other countries must comply with the laws of their own country.
+
+3. THIRD-PARTY TERMS
+The YouTube Terms of Service may restrict downloading content and blocking ads. Reading and complying with those terms is the user's responsibility. Violations may have consequences such as account restrictions.
+
+4. USER RESPONSIBILITY
+The user acknowledges and declares that they hold the rights to the content they download. All legal, criminal and financial liability arising from using the software outside its purpose or unlawfully lies with the person who uses it in that way.
+
+5. DISCLAIMER
+The software is provided free of charge and "as is". No warranty is given that it will work without interruption or error, or that it is fit for a particular purpose. To the extent permitted by applicable law, the developer is not liable for damages arising from the use, inability to use, misuse or unlawful use of the software.
+
+6. INDEPENDENCE
+This software is not affiliated with, approved by or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.
+
+7. PRIVACY AND THIRD-PARTY SOFTWARE
+The software does not collect personal data. Downloading uses yt-dlp, ffmpeg and Node.js; these are subject to their own licenses and are downloaded from their publishers' addresses during setup.
+
+8. SOFTWARE LICENSE
+The source code is licensed under the GNU General Public License version 3 (GPL-3.0). This text is a legal notice and disclaimer; it does not add any restriction to the rights granted by GPL-3.0.
+
+This is a translation of the Turkish text. If the two differ, the Turkish text prevails.

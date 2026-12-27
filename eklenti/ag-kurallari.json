@@ -1,0 +1,4 @@
+[
+  { "id": 1, "action": { "type": "block" }, "condition": { "urlFilter": "||youtube.com/pagead/", "resourceTypes": ["xmlhttprequest", "image", "script", "sub_frame", "ping", "other"] } },
+  { "id": 2, "action": { "type": "block" }, "condition": { "urlFilter": "||youtube.com/youtubei/v1/player/ad_break", "resourceTypes": ["xmlhttprequest"] } }
+]
